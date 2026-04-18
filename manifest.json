@@ -1,0 +1,65 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Texto De Lado
+        By RCA ",
+        "name": "Texto De Lado",
+        "uuid": "48bebc7c-0f4b-4093-9699-105749897ecc",
+        "version": [ 2,7, 2 ],
+        "min_engine_version": [ 1, 26, 0 ]
+    },
+    "modules": [
+        {
+            "description": "Ajustes de texto No. de encantamientos en pantalla principal y texto en esquina superior izquierda y cortapiedra",
+            "type": "resources",
+            "uuid": "ced7834b-8fb1-492c-9eeb-500e923db670",
+            "version": [ 1, 0, 1 ]
+        }
+    ],
+      "subpacks": [
+    {
+      "folder_name": "name + 6 descripcion",
+      "name": "Name + 6 descripcion",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "name + 5 descripcion",
+      "name": "Name + 5 descripcion",
+      "memory_tier": 1
+    },
+    {
+      "folder_name": "name + 4 descripcion",
+      "name": "Name + 4 descripcion",
+      "memory_tier": 1
+    },
+
+    {
+      "folder_name": "name + 3 descripcion",
+      "name": "Name + 3 descripcion",
+      "memory_tier": 1
+    },
+
+    {
+      "folder_name": "name + 2 descripcion",
+      "name": "Name + 2 descripcion",
+      "memory_tier": 1
+    },
+
+    {
+      "folder_name": "name + 1 descripcion",
+      "name": "Name + 1 descripcion",
+      "memory_tier": 1
+    },
+    
+    {
+      "folder_name": "name",
+      "name": "Name",
+      "memory_tier": 1
+    }
+
+
+
+
+  ]
+
+}
